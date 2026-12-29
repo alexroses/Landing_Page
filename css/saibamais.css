@@ -1,0 +1,36 @@
+/* Só o que a página Saiba mais tem de próprio. O resto vem de site.css, copiado do sistema. */
+.celular { width: min(18rem, 78vw); margin-inline: auto; padding: 0.55rem; border-radius: 2.1rem; background: #0f172a; box-shadow: 0 24px 50px -24px rgb(6 78 59 / 0.45); }
+.celular img { display: block; width: 100%; height: auto; border-radius: 1.6rem; }
+
+.momento { display: grid; gap: 1.75rem; align-items: center; padding-block: 2.5rem; }
+.momento + .momento { border-top: 1px solid var(--linha); }
+.momento > * { min-width: 0; }
+.momento h3 { font-size: clamp(1.4rem, 1.2rem + 1vw, 1.85rem); }
+.momento p { margin-top: 0.75rem; max-width: 34rem; color: #3f4c5b; }
+.momento ul, .avisos { display: grid; gap: 0.5rem; margin-top: 1rem; padding: 0; list-style: none; }
+.momento li { position: relative; padding-left: 1.6rem; }
+.momento li::before { content: "✓"; position: absolute; left: 0; color: var(--menta-forte); font-weight: 700; }
+.momento__video { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.momento__video a { padding: 0.55rem 0.95rem; border-radius: 0.8rem; background: var(--superficie); font-size: 0.95rem; font-weight: 600; text-decoration: none; }
+.momento__video a:hover { text-decoration: underline; }
+
+.recibo { width: min(22rem, 100%); margin-inline: auto; padding: 1.4rem; border-radius: 1.5rem; }
+.momento .recibo p { display: flex; justify-content: space-between; gap: 1rem; margin: 0; padding: 0.55rem 0; color: var(--tinta); }
+.recibo b { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.momento .recibo .recibo__total { margin-bottom: 0.75rem; border-top: 1px solid var(--linha); font-size: 1.2rem; font-weight: 700; }
+.momento .recibo .recibo__pos { margin-top: 0.5rem; padding: 0.65rem 0.9rem; border-radius: 0.8rem; background: rgb(255 255 255 / 0.65); font-size: 0.95rem; }
+
+.anuncio a { display: inline-flex; align-items: center; gap: 0.75rem; margin-top: 1.25rem; font-weight: 600; text-decoration: none; }
+.selo--premium { background: var(--marca); color: #fff; }
+.plano__preco small { font-size: 1rem; font-weight: 500; color: var(--suave); }
+.avisos { gap: 0.85rem; max-width: 46rem; margin-top: 1.25rem; color: #3f4c5b; }
+.avisos strong { color: #0f172a; }
+.rodape .rodape__links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
+.rodape__fim { border-top: 0; }
+
+@media (max-width: 24rem) { .topo .marca small { letter-spacing: 0.08em; } .topo .botao--p { padding-inline: 0.75rem; font-size: 0.875rem; } }
+@media (min-width: 60rem) {
+  .momento { grid-template-columns: 1.15fr 1fr; gap: 4rem; padding-block: 3.5rem; }
+  .momento--troca > :first-child { order: 2; }
+}
+.faixa .videos a { background: var(--superficie); }
