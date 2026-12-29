@@ -131,6 +131,9 @@ details > p { padding-bottom: 1rem; color: var(--suave); }
 
 .contato { display: grid; gap: 1.75rem; }
 .contato p a { overflow-wrap: anywhere; }
+.fale { display: grid; gap: 1.25rem; align-items: center; padding: 2rem 1.5rem; border-radius: 1.5rem; }
+.fale h2 { font-size: clamp(1.6rem, 1.3rem + 1.4vw, 2.2rem); }
+@media (min-width: 48rem) { .fale { grid-template-columns: 1fr auto; padding: 2.5rem; } }
 .cartao { display: grid; gap: 1.1rem; padding: 1.4rem; border-radius: 1.25rem; background: var(--superficie); border: 1px solid var(--linha); }
 .cartao .aviso { margin: 0; }
 label { display: block; min-width: 0; font-weight: 600; font-size: 0.925rem; }
