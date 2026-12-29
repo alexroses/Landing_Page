@@ -129,6 +129,8 @@ details > p { padding-bottom: 1rem; color: var(--suave); }
 .comparar .grupo th { background: var(--fundo); color: var(--marca); }
 .sim { color: var(--menta-forte); font-weight: 600; } .nao { color: #64748b; }
 
+.frase { margin-bottom: 1rem; color: var(--marca); font-size: 1.1rem; font-weight: 600; }
+.rodape .frase { margin: 0; padding-top: 1.4rem; font-size: 1rem; }
 .contato { display: grid; gap: 1.75rem; }
 .contato p a { overflow-wrap: anywhere; }
 .fale { display: grid; gap: 1.25rem; align-items: center; padding: 2rem 1.5rem; border-radius: 1.5rem; }
