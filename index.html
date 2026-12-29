@@ -17,7 +17,7 @@
     <meta name="theme-color" content="#eef5f2" />
     <link rel="icon" href="imagens/favicon.png" type="image/png" />
     <link rel="stylesheet" href="css/site.css?v=1" />
-    <link rel="stylesheet" href="css/saibamais.css?v=1" />
+    <link rel="stylesheet" href="css/saibamais.css?v=2" />
   </head>
   <body>
     <header class="topo">
@@ -50,11 +50,14 @@
             <a class="botao botao--claro botao--g" href="#videos">Ver os vídeos</a>
           </div>
           <p class="destaque destaque--p">Sem cartão de crédito. Você usa o Pro por 14 dias e, depois, pode ficar no Grátis.</p>
-          <!-- VÍDEO DO ANÚNCIO: quando estiver no YouTube, troque CODIGO nos dois lugares e tire esta linha e a linha FIM.
-          <p class="anuncio"><a href="https://www.youtube.com/watch?v=CODIGO" target="_blank" rel="noopener" data-video="CODIGO" data-titulo="Conheça o Seu Gerente Digital"><i class="tocar" aria-hidden="true"></i><span>Conheça o sistema em um vídeo curto</span></a></p>
-          FIM -->
         </div>
-        <figure class="celular"><img src="imagens/tela-venda.webp" width="600" height="1052" alt="Tela Vender no celular, com os produtos da loja e quatro itens escolhidos, no total de R$ 65,60" /></figure>
+        <figure class="celular celular--video">
+          <video id="anuncio" controls playsinline preload="none" poster="imagens/anuncio.webp" width="720" height="1280" aria-label="Conheça o Seu Gerente Digital, vídeo de 50 segundos com legendas">
+            <source src="video/conheca-o-sistema.mp4" type="video/mp4" />
+            <a href="video/conheca-o-sistema.mp4">Ver o vídeo de apresentação</a>
+          </video>
+          <button id="tocar-anuncio" class="tocar-anuncio" type="button" hidden><i class="tocar" aria-hidden="true"></i><span>Conheça em 50 segundos</span></button>
+        </figure>
       </section>
 
       <section id="dia" class="faixa">
@@ -266,5 +269,6 @@
       </div>
     </footer>
     <script src="js/videos.js?v=1"></script>
+    <script src="js/anuncio.js?v=1"></script>
   </body>
 </html>
