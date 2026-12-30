@@ -37,3 +37,5 @@
   .momento--troca > :first-child { order: 2; }
 }
 .faixa .videos a { background: var(--superficie); }
+
+.secao--celular { padding-top: 0; }
