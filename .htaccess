@@ -1,0 +1,6 @@
+# O navegador sempre confere se há versão nova antes de usar a página guardada.
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|css|js)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
